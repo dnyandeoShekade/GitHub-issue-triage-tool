@@ -1,0 +1,8 @@
+.env
+data/
+github-issue-triage/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
